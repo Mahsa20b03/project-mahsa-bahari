@@ -1,0 +1,172 @@
+/* ====== Font & Base Styles ====== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+* {
+  box-sizing: border-box;
+  font-family: 'Playfair Display', serif;
+  text-decoration: none;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #a1d1ea;
+}
+/* ====== Secondary Nav (Top Mini Menu) ====== */
+.secondary-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 80px;
+  background-color: #fff;
+  font-size: 14px;
+}
+.secondary-left img {
+  height: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.secondary-right span {
+  margin-left: 25px;
+  cursor: pointer;
+}
+/* ====== Main Nav (Primary Navigation) ====== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background-color: #a1d1ea;
+}
+.nav-part1 img {
+  height: 60px;
+  cursor: pointer;
+}
+.nav-center ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.nav-center ul li {
+  margin: 0 25px;
+}
+.nav-center ul li a {
+  color: black;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.nav-center ul li a:hover {
+  color: #053770;
+}
+.nav-part2 {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.nav-part2 i {
+  font-size: 22px;
+  cursor: pointer;
+  color: black;
+}
+/* ====== Content Area ====== */
+.content {
+  display: flex;
+  padding: 50px 80px;
+}
+/* Content Left (Intro / Main Info) */
+.content-left {
+  width: 45%;
+}
+.content-left h5 {
+  font-size: 20px;
+  color: #053770;
+}
+.content-left h1 {
+  font-size: 50px;
+  font-weight: 600;
+  color: black;
+  margin-bottom: 20px;
+}
+.content-left p {
+  font-size: 18px;
+  font-weight: 500;
+  color: black;
+  margin-bottom: 30px;
+}
+.btn {
+  background-color: #053770;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 15px;
+}
+.btn:hover {
+  background-color: #053770d5;
+}
+/* Content Right (Products / Details / Cards) */
+.content-right {
+  width: 55%;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 20px;
+}
+.content-right::-webkit-scrollbar {
+  display: none;
+}
+.product {
+  min-width: 230px;
+  height: 350px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+.product:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  border: 1px solid rgba(0,0,0,0.25);
+}
+.product img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+.product h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 5px 0 8px;
+}
+.category, .difficulty, .status {
+  font-size: 14px;
+  color: #053770d5;
+  margin: 2px 0;
+}
+.status {
+  font-size: 16px;
+  font-weight: 600;
+  color: #053770;
+}
+/* Contact Form Fields */
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 70%;
+  margin-bottom: 4px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
